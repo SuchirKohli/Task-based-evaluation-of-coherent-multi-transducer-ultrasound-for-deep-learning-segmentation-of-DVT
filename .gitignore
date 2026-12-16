@@ -1,0 +1,18 @@
+# Data and model weights (too large for git; see README)
+*.h5
+*.mat
+*.pt
+*.zip
+dataset/real/
+dataset/samples*/
+dataset/colab_export/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/

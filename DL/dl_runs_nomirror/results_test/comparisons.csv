@@ -1,0 +1,157 @@
+cond,exp,vs,metric,n_phantoms,mean_diff,ci,test,p_raw,family,p_holm,significant_0.05
+clean,3,2,dice_artery,40,-0.0011497519317560019,"[-0.004, 0.002]",Wilcoxon signed-rank,0.599208943085614,secondary,1.0,False
+clean,3,2,dice_patent vein,40,0.001715880799834609,"[-0.013, 0.017]",Wilcoxon signed-rank,0.9458745638355618,primary,0.9458745638355618,False
+clean,3,2,dice_thrombus,30,0.008287644135353297,"[-0.004, 0.022]",Wilcoxon signed-rank,0.12413446232676506,primary,0.3724033869802952,False
+clean,3,2,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+clean,3,6,dice_artery,40,0.24615412075103643,"[0.197, 0.300]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+clean,3,6,dice_patent vein,40,0.04228750440669675,"[0.001, 0.093]",Wilcoxon signed-rank,0.3071656748021836,primary,0.6143313496043672,False
+clean,3,6,dice_thrombus,30,0.024367870483135535,"[-0.002, 0.065]",Wilcoxon signed-rank,0.09194962680339813,primary,0.36779850721359253,False
+clean,3,6,det_auc,40,0.00037037037037035425,"[0.000, 0.002]",paired bootstrap,1.0,secondary,1.0,False
+clean,3,1,dice_artery,40,-0.001712914674917712,"[-0.006, 0.002]",Wilcoxon signed-rank,0.6558992899281293,secondary,1.0,False
+clean,3,1,dice_patent vein,40,0.26169637440128635,"[0.192, 0.337]",Wilcoxon signed-rank,3.5501438686691967e-07,secondary,3.6211467460425806e-05,True
+clean,3,1,dice_thrombus,30,0.34096922678495356,"[0.263, 0.422]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+clean,3,1,det_auc,40,0.21870370370370373,"[0.124, 0.324]",paired bootstrap,0.0,secondary,0.0,True
+clean,2,1,dice_artery,40,-0.0005631627431617103,"[-0.003, 0.002]",Wilcoxon signed-rank,0.6752568088832049,secondary,1.0,False
+clean,2,1,dice_patent vein,40,0.2599804936014517,"[0.192, 0.338]",Wilcoxon signed-rank,7.78192158306192e-07,secondary,7.548463935570062e-05,True
+clean,2,1,dice_thrombus,30,0.3326815826496003,"[0.261, 0.415]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+clean,2,1,det_auc,40,0.21870370370370373,"[0.126, 0.317]",paired bootstrap,0.0,secondary,0.0,True
+clean,4,1,dice_artery,40,-0.004384257750005463,"[-0.008, -0.000]",Wilcoxon signed-rank,0.017831046616265667,secondary,1.0,False
+clean,4,1,dice_patent vein,40,0.26466300110769775,"[0.196, 0.338]",Wilcoxon signed-rank,3.0264240811504673e-07,secondary,3.1172168035849814e-05,True
+clean,4,1,dice_thrombus,30,0.3475070161722654,"[0.271, 0.434]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+clean,4,1,det_auc,40,0.21870370370370373,"[0.126, 0.319]",paired bootstrap,0.0,secondary,0.0,True
+clean,5,1,dice_artery,40,-0.002326829528112842,"[-0.007, 0.003]",Wilcoxon signed-rank,0.2213606056466233,secondary,1.0,False
+clean,5,1,dice_patent vein,40,0.2691048330299037,"[0.200, 0.346]",Wilcoxon signed-rank,3.8437972188690316e-07,secondary,3.8437972188690315e-05,True
+clean,5,1,dice_thrombus,30,0.3474363274190632,"[0.274, 0.427]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+clean,5,1,det_auc,40,0.21870370370370373,"[0.123, 0.326]",paired bootstrap,0.0,secondary,0.0,True
+clean,6,1,dice_artery,40,-0.24786703542595417,"[-0.308, -0.198]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+clean,6,1,dice_patent vein,40,0.21940886999458958,"[0.127, 0.307]",Wilcoxon signed-rank,9.770460307534257e-05,secondary,0.00879341427678083,True
+clean,6,1,dice_thrombus,30,0.31660135630181807,"[0.243, 0.396]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+clean,6,1,det_auc,40,0.21833333333333338,"[0.122, 0.325]",paired bootstrap,0.0,secondary,0.0,True
+clean,2,6,dice_artery,40,0.24730387268279247,"[0.199, 0.306]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+clean,2,6,dice_patent vein,40,0.040571623606862145,"[0.002, 0.089]",Wilcoxon signed-rank,0.11147390314254788,secondary,1.0,False
+clean,2,6,dice_thrombus,30,0.016080226347782233,"[-0.005, 0.046]",Wilcoxon signed-rank,0.06989291124045849,secondary,1.0,False
+clean,2,6,det_auc,40,0.00037037037037035425,"[0.000, 0.002]",paired bootstrap,1.0,secondary,1.0,False
+clean,4,6,dice_artery,40,0.24348277767594873,"[0.191, 0.298]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+clean,4,6,dice_patent vein,40,0.04525413111310818,"[0.004, 0.099]",Wilcoxon signed-rank,0.16680884340637725,secondary,1.0,False
+clean,4,6,dice_thrombus,30,0.03090565987044735,"[0.006, 0.070]",Wilcoxon signed-rank,0.02084985189139843,secondary,1.0,False
+clean,4,6,det_auc,40,0.00037037037037035425,"[0.000, 0.002]",paired bootstrap,1.0,secondary,1.0,False
+clean,5,6,dice_artery,40,0.24554020589784137,"[0.195, 0.301]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+clean,5,6,dice_patent vein,40,0.04969596303531409,"[0.010, 0.099]",Wilcoxon signed-rank,0.020918372932892625,secondary,1.0,False
+clean,5,6,dice_thrombus,30,0.03083497111724529,"[0.005, 0.069]",Wilcoxon signed-rank,0.016431212425231934,secondary,1.0,False
+clean,5,6,det_auc,40,0.00037037037037035425,"[0.000, 0.002]",paired bootstrap,1.0,secondary,1.0,False
+clean,4,3,dice_artery,40,-0.0026713430750877508,"[-0.006, 0.001]",Wilcoxon signed-rank,0.19219595044887683,secondary,1.0,False
+clean,4,3,dice_patent vein,40,0.002966626706411425,"[-0.010, 0.017]",Wilcoxon signed-rank,0.729618806544102,secondary,1.0,False
+clean,4,3,dice_thrombus,30,0.006537789387311818,"[-0.003, 0.016]",Wilcoxon signed-rank,0.1641840822994709,secondary,1.0,False
+clean,4,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+clean,5,3,dice_artery,40,-0.0006139148531951299,"[-0.004, 0.002]",Wilcoxon signed-rank,0.7954479165618977,secondary,1.0,False
+clean,5,3,dice_patent vein,40,0.007408458628617343,"[-0.005, 0.021]",Wilcoxon signed-rank,0.5716788525651493,secondary,1.0,False
+clean,5,3,dice_thrombus,30,0.006467100634109753,"[-0.000, 0.014]",Wilcoxon signed-rank,0.11417667381465435,secondary,1.0,False
+clean,5,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+clean,7,4,dice_artery,40,-0.0004979745579626743,"[-0.002, 0.001]",Wilcoxon signed-rank,0.5359713830403052,secondary,1.0,False
+clean,7,4,dice_patent vein,40,-0.021677408383871048,"[-0.035, -0.005]",Wilcoxon signed-rank,2.5488048650723977e-05,secondary,0.00237038852451733,True
+clean,7,4,dice_thrombus,30,-0.017378327312304216,"[-0.027, -0.009]",Wilcoxon signed-rank,0.0008718203753232956,secondary,0.07672019302845001,False
+clean,7,4,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+clean,8,3,dice_artery,40,-0.0014190274333227171,"[-0.005, 0.001]",Wilcoxon signed-rank,0.4358124383925315,secondary,1.0,False
+clean,8,3,dice_patent vein,40,-0.03306552340410597,"[-0.045, -0.022]",Wilcoxon signed-rank,9.80562321452543e-07,secondary,9.315342053799159e-05,True
+clean,8,3,dice_thrombus,30,-0.02331033008325871,"[-0.041, -0.008]",Wilcoxon signed-rank,0.012047622352838516,secondary,0.9999526552855968,False
+clean,8,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+clean,7,8,dice_artery,40,-0.0017502901997277082,"[-0.004, 0.001]",Wilcoxon signed-rank,0.1423485195809917,secondary,1.0,False
+clean,7,8,dice_patent vein,40,0.014354741726646345,"[0.000, 0.031]",Wilcoxon signed-rank,0.020572203520485728,secondary,1.0,False
+clean,7,8,dice_thrombus,30,0.012469792158266308,"[-0.002, 0.030]",Wilcoxon signed-rank,0.2710056286305189,secondary,1.0,False
+clean,7,8,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+snr40,3,2,dice_artery,40,-0.0008554729347169749,"[-0.004, 0.003]",Wilcoxon signed-rank,0.6558992899281293,secondary,1.0,False
+snr40,3,2,dice_patent vein,40,-3.753006187051377e-05,"[-0.016, 0.016]",Wilcoxon signed-rank,0.8151111910140539,secondary,1.0,False
+snr40,3,2,dice_thrombus,30,0.009653033434022315,"[-0.003, 0.023]",Wilcoxon signed-rank,0.10483990423381329,secondary,1.0,False
+snr40,3,2,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+snr40,3,6,dice_artery,40,0.2535010107770117,"[0.205, 0.306]",Wilcoxon signed-rank,3.637978807091713e-12,secondary,4.220055416226387e-10,True
+snr40,3,6,dice_patent vein,40,0.03860498171594161,"[-0.002, 0.092]",Wilcoxon signed-rank,0.3458678890150303,secondary,1.0,False
+snr40,3,6,dice_thrombus,30,0.024598285148077863,"[-0.002, 0.063]",Wilcoxon signed-rank,0.140283040702343,secondary,1.0,False
+snr40,3,6,det_auc,40,0.0007407407407407085,"[0.000, 0.004]",paired bootstrap,0.897,secondary,1.0,False
+snr40,3,1,dice_artery,40,-0.0010554076557750202,"[-0.005, 0.003]",Wilcoxon signed-rank,0.7245544941888511,secondary,1.0,False
+snr40,3,1,dice_patent vein,40,0.2616739406474932,"[0.191, 0.339]",Wilcoxon signed-rank,3.8437972188690316e-07,secondary,3.8437972188690315e-05,True
+snr40,3,1,dice_thrombus,30,0.3458572788694795,"[0.272, 0.421]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+snr40,3,1,det_auc,40,0.22537037037037033,"[0.139, 0.335]",paired bootstrap,0.0,secondary,0.0,True
+snr40,2,1,dice_artery,40,-0.00019993472105804544,"[-0.003, 0.003]",Wilcoxon signed-rank,0.7546940826050559,secondary,1.0,False
+snr40,2,1,dice_patent vein,40,0.2617114707093637,"[0.189, 0.336]",Wilcoxon signed-rank,7.78192158306192e-07,secondary,7.548463935570062e-05,True
+snr40,2,1,dice_thrombus,30,0.3362042454354571,"[0.265, 0.421]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+snr40,2,1,det_auc,40,0.22537037037037033,"[0.130, 0.332]",paired bootstrap,0.0,secondary,0.0,True
+snr40,4,1,dice_artery,40,-0.0031431109654920853,"[-0.007, 0.000]",Wilcoxon signed-rank,0.09723449486591562,secondary,1.0,False
+snr40,4,1,dice_patent vein,40,0.2649568077306291,"[0.193, 0.338]",Wilcoxon signed-rank,3.8437972188690316e-07,secondary,3.8437972188690315e-05,True
+snr40,4,1,dice_thrombus,30,0.35368006629554327,"[0.272, 0.438]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+snr40,4,1,det_auc,40,0.22537037037037033,"[0.131, 0.334]",paired bootstrap,0.0,secondary,0.0,True
+snr40,5,1,dice_artery,40,-0.0008387549030485942,"[-0.005, 0.004]",Wilcoxon signed-rank,0.7852034492480016,secondary,1.0,False
+snr40,5,1,dice_patent vein,40,0.2716865251789103,"[0.199, 0.347]",Wilcoxon signed-rank,3.5501438686691967e-07,secondary,3.6211467460425806e-05,True
+snr40,5,1,dice_thrombus,30,0.35345397723873473,"[0.279, 0.434]",Wilcoxon signed-rank,1.862645149230957e-09,secondary,2.123415470123291e-07,True
+snr40,5,1,det_auc,40,0.22537037037037033,"[0.134, 0.334]",paired bootstrap,0.0,secondary,0.0,True
+snr40,6,1,dice_artery,40,-0.25455641843278676,"[-0.308, -0.206]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+snr40,6,1,dice_patent vein,40,0.22306895893155163,"[0.129, 0.315]",Wilcoxon signed-rank,7.977876185406998e-05,secondary,0.007259867328720368,True
+snr40,6,1,dice_thrombus,30,0.32125899372140154,"[0.245, 0.402]",Wilcoxon signed-rank,9.313225746154785e-09,secondary,9.778887033462524e-07,True
+snr40,6,1,det_auc,40,0.22462962962962962,"[0.135, 0.331]",paired bootstrap,0.0,secondary,0.0,True
+snr40,2,6,dice_artery,40,0.2543564837117287,"[0.205, 0.307]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+snr40,2,6,dice_patent vein,40,0.038642511777812125,"[0.003, 0.087]",Wilcoxon signed-rank,0.16287071087412586,secondary,1.0,False
+snr40,2,6,dice_thrombus,30,0.01494525171405555,"[-0.006, 0.046]",Wilcoxon signed-rank,0.3817984350025654,secondary,1.0,False
+snr40,2,6,det_auc,40,0.0007407407407407085,"[0.000, 0.003]",paired bootstrap,0.912,secondary,1.0,False
+snr40,4,6,dice_artery,40,0.2514133074672947,"[0.202, 0.299]",Wilcoxon signed-rank,1.8189894035458565e-12,secondary,2.255546860396862e-10,True
+snr40,4,6,dice_patent vein,40,0.04188784879907744,"[-0.000, 0.096]",Wilcoxon signed-rank,0.1090498065889617,secondary,1.0,False
+snr40,4,6,dice_thrombus,30,0.032421072574141736,"[0.007, 0.074]",Wilcoxon signed-rank,0.005382779985666275,secondary,0.4575362987816334,False
+snr40,4,6,det_auc,40,0.0007407407407407085,"[0.000, 0.003]",paired bootstrap,0.91,secondary,1.0,False
+snr40,5,6,dice_artery,40,0.2537176635297381,"[0.206, 0.304]",Wilcoxon signed-rank,3.637978807091713e-12,secondary,4.220055416226387e-10,True
+snr40,5,6,dice_patent vein,40,0.048617566247358635,"[0.010, 0.097]",Wilcoxon signed-rank,0.041114373337935335,secondary,1.0,False
+snr40,5,6,dice_thrombus,30,0.03219498351733328,"[0.006, 0.071]",Wilcoxon signed-rank,0.01453801617026329,secondary,1.0,False
+snr40,5,6,det_auc,40,0.0007407407407407085,"[0.000, 0.003]",paired bootstrap,0.839,secondary,1.0,False
+snr40,4,3,dice_artery,40,-0.002087703309717065,"[-0.006, 0.002]",Wilcoxon signed-rank,0.1577509693797765,secondary,1.0,False
+snr40,4,3,dice_patent vein,40,0.0032828670831358286,"[-0.010, 0.018]",Wilcoxon signed-rank,0.8999815930539448,secondary,1.0,False
+snr40,4,3,dice_thrombus,30,0.007822787426063871,"[-0.002, 0.018]",Wilcoxon signed-rank,0.08406547829508781,secondary,1.0,False
+snr40,4,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+snr40,5,3,dice_artery,40,0.00021665275272642615,"[-0.003, 0.003]",Wilcoxon signed-rank,0.8471556244439853,secondary,1.0,False
+snr40,5,3,dice_patent vein,40,0.010012584531417021,"[-0.001, 0.025]",Wilcoxon signed-rank,0.5297268757576521,secondary,1.0,False
+snr40,5,3,dice_thrombus,30,0.007596698369255413,"[0.000, 0.015]",Wilcoxon signed-rank,0.13473508320748806,secondary,1.0,False
+snr40,5,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+snr40,7,4,dice_artery,40,-0.0007140824885144642,"[-0.003, 0.001]",Wilcoxon signed-rank,0.42021225081225566,secondary,1.0,False
+snr40,7,4,dice_patent vein,40,-0.019325279875968836,"[-0.034, -0.001]",Wilcoxon signed-rank,5.772880754419359e-05,secondary,0.00531105029406581,True
+snr40,7,4,dice_thrombus,30,-0.015364655987492749,"[-0.024, -0.007]",Wilcoxon signed-rank,0.0032229889184236526,secondary,0.27717704698443413,False
+snr40,7,4,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+snr40,8,3,dice_artery,40,-0.0015000275993980045,"[-0.005, 0.002]",Wilcoxon signed-rank,0.22650754260575923,secondary,1.0,False
+snr40,8,3,dice_patent vein,40,-0.03209565247543415,"[-0.044, -0.021]",Wilcoxon signed-rank,2.609550508783929e-06,secondary,0.00024529774782568935,True
+snr40,8,3,dice_thrombus,30,-0.022805642651559998,"[-0.040, -0.009]",Wilcoxon signed-rank,0.010598260909318924,secondary,0.8902539163827896,False
+snr40,8,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+snr40,7,8,dice_artery,40,-0.0013017581988335248,"[-0.004, 0.002]",Wilcoxon signed-rank,0.1537894909415627,secondary,1.0,False
+snr40,7,8,dice_patent vein,40,0.016053239682601146,"[0.001, 0.033]",Wilcoxon signed-rank,0.027095387923697766,secondary,1.0,False
+snr40,7,8,dice_thrombus,30,0.015263774090131122,"[0.000, 0.031]",Wilcoxon signed-rank,0.1459994912147522,secondary,1.0,False
+snr40,7,8,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+ax0.25,7,4,dice_artery,40,0.00029876864151432705,"[-0.003, 0.003]",Wilcoxon signed-rank,0.5808067661073437,secondary,1.0,False
+ax0.25,7,4,dice_patent vein,40,-0.01514354217537905,"[-0.027, -0.001]",Wilcoxon signed-rank,0.0005475916314319289,calibration,0.0071186912086150765,True
+ax0.25,7,4,dice_thrombus,30,-0.013848487736808694,"[-0.022, -0.007]",Wilcoxon signed-rank,0.00016989745199680328,calibration,0.0025484617799520493,True
+ax0.25,7,4,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+ax0.25,8,3,dice_artery,40,-0.001652527852589397,"[-0.005, 0.001]",Wilcoxon signed-rank,0.33356623058170953,secondary,1.0,False
+ax0.25,8,3,dice_patent vein,40,-0.03494234230165909,"[-0.050, -0.023]",Wilcoxon signed-rank,1.7987750647222773e-06,calibration,3.237795116500099e-05,True
+ax0.25,8,3,dice_thrombus,30,-0.020032041633146213,"[-0.034, -0.007]",Wilcoxon signed-rank,0.0006665531545877457,calibration,0.007998637855052948,True
+ax0.25,8,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+ax0.25,7,8,dice_artery,40,-0.0001319402883475873,"[-0.003, 0.003]",Wilcoxon signed-rank,0.8785070700851065,secondary,1.0,False
+ax0.25,7,8,dice_patent vein,40,0.014402897605842149,"[-0.001, 0.031]",Wilcoxon signed-rank,0.007750971009137779,calibration,0.0640031062066555,False
+ax0.25,7,8,dice_thrombus,30,0.013576220530633447,"[0.003, 0.025]",Wilcoxon signed-rank,0.026228994131088257,calibration,0.1836029589176178,False
+ax0.25,7,8,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+lat0.50,7,4,dice_artery,40,0.0040733907947572146,"[0.002, 0.006]",Wilcoxon signed-rank,0.0006032901037542615,secondary,0.053692819234129274,False
+lat0.50,7,4,dice_patent vein,40,0.000994344309514716,"[-0.014, 0.019]",Wilcoxon signed-rank,0.20880940746911425,calibration,0.4176188149382285,False
+lat0.50,7,4,dice_thrombus,30,-0.00516977514686977,"[-0.014, 0.003]",Wilcoxon signed-rank,0.6408254038542509,calibration,0.6408254038542509,False
+lat0.50,7,4,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+lat0.50,8,3,dice_artery,40,-0.0025215696262416406,"[-0.006, 0.001]",Wilcoxon signed-rank,0.09723449486591562,secondary,1.0,False
+lat0.50,8,3,dice_patent vein,40,-0.006694376399068351,"[-0.020, 0.007]",Wilcoxon signed-rank,0.05831414964479679,calibration,0.29157074822398393,False
+lat0.50,8,3,dice_thrombus,30,-0.012533859908345324,"[-0.027, 0.001]",Wilcoxon signed-rank,0.10943205840885639,calibration,0.40158942341804504,False
+lat0.50,8,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+lat0.50,7,8,dice_artery,40,-0.00050191601520376,"[-0.003, 0.003]",Wilcoxon signed-rank,0.2162961354260915,secondary,1.0,False
+lat0.50,7,8,dice_patent vein,40,0.013838545043993174,"[0.001, 0.027]",Wilcoxon signed-rank,0.02815968325744075,calibration,0.1836029589176178,False
+lat0.50,7,8,dice_thrombus,30,0.01699322035535112,"[0.002, 0.034]",Wilcoxon signed-rank,0.10039735585451126,calibration,0.40158942341804504,False
+lat0.50,7,8,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+rot2,7,4,dice_artery,40,0.014053692986689237,"[0.010, 0.019]",Wilcoxon signed-rank,9.226823749486357e-08,secondary,9.595896699465811e-06,True
+rot2,7,4,dice_patent vein,40,0.057057785040410314,"[0.039, 0.076]",Wilcoxon signed-rank,2.844343916031101e-06,calibration,4.8353846572528716e-05,True
+rot2,7,4,dice_thrombus,30,0.031743449508054675,"[0.016, 0.048]",Wilcoxon signed-rank,0.0006665531545877457,calibration,0.007998637855052948,True
+rot2,7,4,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+rot2,8,3,dice_artery,40,0.007360161546868924,"[0.003, 0.012]",Wilcoxon signed-rank,0.001770566779669025,secondary,0.15403930983120517,False
+rot2,8,3,dice_patent vein,40,0.04543609770775022,"[0.032, 0.062]",Wilcoxon signed-rank,3.3140403404498725e-06,calibration,5.302464544719796e-05,True
+rot2,8,3,dice_thrombus,30,0.03361832019900859,"[0.011, 0.056]",Wilcoxon signed-rank,0.007111456245183945,calibration,0.0640031062066555,False
+rot2,8,3,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False
+rot2,7,8,dice_artery,40,0.0021386113563126806,"[-0.001, 0.006]",Wilcoxon signed-rank,0.45981367328386114,secondary,1.0,False
+rot2,7,8,dice_patent vein,40,0.021543345549043157,"[0.011, 0.033]",Wilcoxon signed-rank,0.00034095932266995423,calibration,0.004773430517379359,True
+rot2,7,8,dice_thrombus,30,0.028785187079745735,"[0.011, 0.049]",Wilcoxon signed-rank,0.0037444327026605606,calibration,0.037444327026605606,True
+rot2,7,8,det_auc,40,0.0,"[0.000, 0.000]",paired bootstrap,1.0,secondary,1.0,False

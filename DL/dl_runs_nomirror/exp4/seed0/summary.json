@@ -1,0 +1,22 @@
+{
+ "exp": 4,
+ "best_val_mean_dice": 0.9039969444274902,
+ "best_epoch": 43,
+ "args": {
+  "exp": 4,
+  "data": "dvt_dataset.h5",
+  "out": "/content/drive/MyDrive/JHU/ACCM/dl_runs_nomirror",
+  "epochs": 80,
+  "batch": 16,
+  "lr": 0.0003,
+  "patience": 20,
+  "seed": 0,
+  "conds": [
+   "clean",
+   "snr40"
+  ],
+  "workers": 2,
+  "no_flip": true,
+  "max_batches": 0
+ }
+}

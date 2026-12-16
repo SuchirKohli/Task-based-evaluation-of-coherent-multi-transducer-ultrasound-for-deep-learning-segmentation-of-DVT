@@ -1,0 +1,52 @@
+{
+ "args": {
+  "exp": 7,
+  "data": "dvt_dataset_cal.h5",
+  "out": "/content/drive/MyDrive/JHU/ACCM/dl_runs_nomirror",
+  "epochs": 80,
+  "batch": 16,
+  "lr": 0.0003,
+  "patience": 20,
+  "seed": 2,
+  "conds": [
+   "clean",
+   "snr40",
+   "cal_a",
+   "cal_b"
+  ],
+  "workers": 2,
+  "no_flip": true,
+  "max_batches": 0
+ },
+ "experiment": {
+  "name": "4-channel paths, calibration-aware",
+  "input": "paths",
+  "train_conds": [
+   "clean",
+   "snr40",
+   "cal_a",
+   "cal_b"
+  ]
+ },
+ "augmentation": {
+  "p_flip": 0.0,
+  "gain_db": 3.0,
+  "ramp_db": 3.0,
+  "p_blur": 0.2,
+  "blur_sigma": [
+   0.5,
+   1.0
+  ]
+ },
+ "data_md5": "66fe0b884fa72d3b7a94d099679f7c70",
+ "n_train": 252,
+ "n_val": 48,
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "monai": "1.6.2",
+  "numpy": "2.4.6"
+ },
+ "gpu": "Tesla T4",
+ "started": "2026-12-12 16:24"
+}

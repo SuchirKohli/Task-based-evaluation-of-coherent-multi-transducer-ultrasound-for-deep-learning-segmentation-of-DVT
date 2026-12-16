@@ -1,0 +1,44 @@
+{
+ "args": {
+  "exp": 5,
+  "data": "dvt_dataset.h5",
+  "out": "/content/drive/MyDrive/JHU/ACCM/dl_runs_nomirror",
+  "epochs": 80,
+  "batch": 16,
+  "lr": 0.0003,
+  "patience": 20,
+  "seed": 2,
+  "conds": [
+   "clean",
+   "snr40"
+  ],
+  "workers": 2,
+  "no_flip": true,
+  "max_batches": 0
+ },
+ "experiment": {
+  "name": "CoMTUS F-DMAS",
+  "input": "fdmas"
+ },
+ "augmentation": {
+  "p_flip": 0.0,
+  "gain_db": 3.0,
+  "ramp_db": 3.0,
+  "p_blur": 0.2,
+  "blur_sigma": [
+   0.5,
+   1.0
+  ]
+ },
+ "data_md5": "3378c4f20d508f6df70ba5dbf18ae79a",
+ "n_train": 252,
+ "n_val": 48,
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "monai": "1.6.2",
+  "numpy": "2.4.6"
+ },
+ "gpu": "Tesla T4",
+ "started": "2026-12-12 12:51"
+}
