@@ -141,7 +141,3 @@ bash Code/dataset/run_test_pipeline.sh       # -> dataset/dvt_test.h5 and datase
 ```bash
 (cd DL && zip -q ../DL_code.zip *.py README.md TRAINING_PLAN.md)
 ```
-
-## Citation
-
-If you use this code, please cite the report (`report/report_main.pdf`).
