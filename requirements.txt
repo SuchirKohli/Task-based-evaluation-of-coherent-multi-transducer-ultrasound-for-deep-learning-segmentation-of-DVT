@@ -1,19 +1,19 @@
-# Training (versions used on Google Colab, NVIDIA T4, Python 3.13)
-torch==2.14.1
+# Python 3.11. One environment for evaluation, analysis, figures, the clinical check and the
+# k-wave-python GPU worker: these are the exact versions that produced the reported results.
+# CPU-only PyTorch: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
 monai==1.6.2
-numpy==2.4.6
-scipy==1.16.3
-h5py==3.14.0
-
-# Figures, analysis and the clinical check (versions used for evaluation on CPU)
+numpy==2.2.6
+scipy==1.15.3
+h5py==3.16.0
 matplotlib==3.10.9
 pillow==13.0.0
 opencv-python==4.13.0.92
 pydicom==3.0.2
 pylibjpeg==2.1.0
 pylibjpeg-libjpeg==2.5.0
-
-# GPU simulation worker (Code/colab/)
 k-wave-python==0.6.2
 
+# Training was run on Google Colab (NVIDIA T4, Python 3.13) with PyTorch 2.14.1 (CUDA 13.0),
+# MONAI 1.6.2, NumPy 2.4.6, SciPy 1.16.3 and h5py 3.14.0; DL/colab_train.ipynb installs what it needs.
 # Not installable with pip: MATLAB R2026a with k-Wave 1.4.1 (simulation and beamforming).

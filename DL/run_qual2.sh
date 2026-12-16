@@ -1,5 +1,5 @@
 #!/bin/bash
-P=/tmp/claude-1000/s/628943175097/scratchpad/kwenv/bin/python
+P="${PYTHON:-python}"   # set PYTHON to use another interpreter
 cd "$(dirname "$0")"
 while pgrep -f run_qual.sh >/dev/null; do sleep 10; done
 for c in clean rot4; do
